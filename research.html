@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2번 추가 조사 - 미술가의 시간 여행</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="group"><span class="glabel">작품 만나기</span><a href="index.html">🏛 미술관</a><a href="janggi.html">장기놀이</a><a href="playground.html">놀이터</a></div>
+  <div class="group write"><span class="glabel">✏️ 평가지 쓰기</span><a href="compare.html"><small>1번</small>작품 비교하기</a><a href="research.html" aria-current="page"><small>2번</small>추가 조사</a><a href="essay.html"><small>2번</small>비교 감상문</a></div>
+</nav>
+<main>
+  <h1>2번 · 추가 조사</h1>
+  <div class="question">
+    <span class="badge">평가지 2번 · 추가 조사 칸</span>
+    <p>작품에 대한 정보나 작가에 대해 조사해 보세요.</p>
+  </div>
+
+  <ol class="how">
+    <li><b>① 작품 고르기</b>아래에서 장기놀이 또는 놀이터를 눌러요.</li>
+    <li><b>② 읽고 고르기</b>궁금한 제목을 눌러 읽고, 마음에 들면 골라요.</li>
+    <li><b>③ 내 말로 쓰기</b><b>두 작품 모두</b>, 베끼지 말고 줄여서 써요.</li>
+  </ol>
+
+  <div class="works">
+    <button type="button" data-show="old" aria-pressed="true"><img src="images/janggi.jpg" alt="">장기놀이 · 조영석</button>
+    <button type="button" data-show="new" aria-pressed="false"><img src="images/playground.jpg" alt="">놀이터 · 이수억</button>
+  </div>
+
+  <div class="panel" id="old">
+    <h2>👤 작가 이야기</h2>
+    <details class="topic" data-work="old">
+      <summary><span class="name">선비 화가 조영석</span></summary>
+      <div class="body">
+        <ul><li>1686년에 태어나 1761년에 세상을 떠났어요.</li><li>1713년 진사 시험에 합격하고 벼슬을 한 선비예요.</li><li>호는 <b>관아재</b>예요.</li><li>산과 물, 새와 동물도 그렸는데, 특히 <b>인물 그림</b>을 잘 그렸어요.</li></ul>
+        <p class="q">🤔 직업 화가가 아닌 선비가 그림을 그린 까닭은 무엇일까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="old">
+      <summary><span class="name">보고 관찰해서 그리기</span></summary>
+      <div class="body">
+        <ul><li>옛 그림을 따라 그리기만 하기보다, <b>실제 모습을 자세히 보고</b> 그리는 것을 중요하게 여겼어요.</li><li>윤두서와 함께 조선 후기에 <b>풍속화</b>(사람들의 생활 모습을 그린 그림)가 널리 그려지는 데 앞장섰어요.</li></ul>
+        <p class="q">🤔 직접 보고 그린 것 같은 부분을 그림에서 찾아볼까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="old">
+      <summary><span class="name">임금의 초상화를 거절한 일</span></summary>
+      <div class="body">
+        <ul><li>1735년, 세조 임금의 초상화를 다시 그리라는 명령을 받았어요.</li><li>그림 재주로 임금을 섬기는 것은 선비의 길이 아니라며 <b>사양</b>했어요.</li><li>이 일로 몇 달 동안 감옥에 갇히기도 했어요.</li></ul>
+        <p class="q">🤔 내가 조영석이라면 어떻게 했을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="old">
+      <summary><span class="name">생활이 담긴 그림책 『사제첩』</span></summary>
+      <div class="body">
+        <ul><li>조영석의 그림을 모은 책이에요.</li><li>바느질하는 모습, 새참(일하다 먹는 간식) 먹는 모습처럼 <b>보통 사람들의 생활</b>이 담겨 있어요.</li></ul>
+        <p class="q">🤔 나의 하루에서 그림으로 남기고 싶은 장면은 무엇인가요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+
+    <h2>🖼 작품·시대 이야기</h2>
+    <details class="topic" data-work="old">
+      <summary><span class="name">제목 '현이도'의 비밀</span></summary>
+      <div class="body">
+        <ul><li>공자는 아무 일도 하지 않고 지내는 것보다 바둑이나 장기라도 두는 것이 낫다고 했어요.</li><li>'<b>현이(賢已)</b>'는 이 말에서 나왔고, '도(圖)'는 그림이라는 뜻이에요.</li></ul>
+        <p class="q">🤔 화가는 놀이와 쉬는 시간을 어떻게 생각했을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="old">
+      <summary><span class="name">한 그림 속 세 가지 놀이</span></summary>
+      <div class="body">
+        <ul><li>가운데에서는 <b>장기</b>를 두고, 한쪽에는 <b>쌍륙</b>과 <b>바둑</b> 도구가 있어요.</li><li>당시 어른들이 즐기던 놀이를 한 번에 볼 수 있어요.</li><li>쌍륙은 주사위를 던져 말을 옮기는 놀이예요.</li></ul>
+        <p class="q">🤔 그림에서 쌍륙 말(뾰족한 모양)을 찾았나요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="old">
+      <summary><span class="name">모자로 보는 조선 사람</span></summary>
+      <div class="body">
+        <ul><li>외출할 때 쓰는 <b>갓</b>, 집에서 쓰는 <b>탕건</b>, 네모난 <b>사방건</b> 등 여러 가지 쓰개(머리에 쓰는 것)가 나와요.</li><li>아무것도 쓰지 않고 머리를 묶은 사람도 있어요.</li></ul>
+        <p class="q">🤔 모자를 보면 그 사람에 대해 무엇을 짐작할 수 있을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="old">
+      <summary><span class="name">위에서 내려다본 그림</span></summary>
+      <div class="body">
+        <ul><li>화가는 <b>높은 곳에서 비스듬히 내려다보는 것처럼</b> 그렸어요.</li><li>그래서 놀이판과 사람들의 표정, 움직임을 한눈에 볼 수 있어요.</li></ul>
+        <p class="q">🤔 눈높이에서 그렸다면 무엇이 가려졌을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+  </div>
+
+  <div class="panel" id="new" hidden>
+    <h2>👤 작가 이야기</h2>
+    <details class="topic" data-work="new">
+      <summary><span class="name">어린 시절과 그림 공부</span></summary>
+      <div class="body">
+        <ul><li>1918년 함경남도 정평에서 태어나 1990년에 세상을 떠났어요.</li><li>학교 선생님으로 일하다가 일본 도쿄의 미술 학교에서 <b>서양화</b>를 공부했어요.</li></ul>
+        <p class="q">🤔 하고 싶은 것을 새로 배우러 갈 때 어떤 마음이었을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="new">
+      <summary><span class="name">전쟁을 그린 종군 화가</span></summary>
+      <div class="body">
+        <ul><li>6·25 전쟁 때 남쪽으로 내려와 <b>종군 화가</b>(군대와 함께 다니며 그림을 그리는 화가)로 활동했어요.</li><li>「폐허의 서울」, 「6·25 동란」 같은 그림에 전쟁의 아픔을 담았어요.</li></ul>
+        <p class="q">🤔 전쟁을 겪은 화가에게 뛰노는 아이들은 어떻게 보였을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="new">
+      <summary><span class="name">달라지는 그림 모습</span></summary>
+      <div class="body">
+        <ul><li>처음에는 보이는 모습을 사실대로 그렸어요.</li><li>1950년대에는 모양을 바꾸어 그리다가, 한동안은 무엇을 그렸는지 알아보기 어려운 <b>추상화</b>도 그렸어요.</li><li>'놀이터'는 사람의 모습을 알아보기 쉽게 그린 그림이에요.</li></ul>
+        <p class="q">🤔 화가의 그림 모습은 왜 바뀔까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="new">
+      <summary><span class="name">우리 것을 사랑한 화가</span></summary>
+      <div class="body">
+        <ul><li>나이가 들어서는 우리 전통을 주제로 한 작품도 만들었어요.</li><li>우리 역사와 문화유산을 담은 「<b>민족의 향</b>」(1987년)</li><li>농악을 그린 「<b>농악</b>」 연작(1988년)</li></ul>
+        <p class="q">🤔 내가 그림으로 알리고 싶은 우리 문화는 무엇인가요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+
+    <h2>🖼 작품·시대 이야기</h2>
+    <details class="topic" data-work="new">
+      <summary><span class="name">1989년의 어린이</span></summary>
+      <div class="body">
+        <ul><li>1980년대에는 지금보다 <b>어린이가 훨씬 많았어요</b>.</li><li>한 반의 학생 수도 지금보다 많았고, 동네 놀이터는 아이들이 만나는 장소였어요.</li></ul>
+        <p class="q">🤔 우리 동네 놀이터와 무엇이 다른가요? 어른들께 여쭤볼까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="new">
+      <summary><span class="name">유채 물감의 특징</span></summary>
+      <div class="body">
+        <ul><li>기름을 섞어 쓰는 물감이에요.</li><li>천천히 말라서 여러 번 덧칠하거나 색을 부드럽게 섞기 좋아요.</li><li>진하고 풍부한 색을 낼 수 있어요.</li></ul>
+        <p class="q">🤔 수채 물감으로 그렸다면 느낌이 어떻게 달랐을까요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+    <details class="topic" data-work="new">
+      <summary><span class="name">화가는 왜 놀이터를 그렸을까?</span></summary>
+      <div class="body">
+        <p>화가의 마음은 작품을 보며 <b>짐작</b>해 볼 수 있어요. 감상하는 사람마다 다르게 볼 수 있어요.</p>
+        <ul><li>화면을 가득 채운 아이들은 무엇을 보여 줄까요?</li><li>밝은 옷 색깔은 어떤 느낌을 줄까요?</li><li>창밖을 내다보는 어른을 그린 까닭은 무엇일까요?</li></ul>
+        <p class="q">🤔 내 생각에 화가가 전하고 싶었던 마음은 무엇인가요?</p>
+        <button class="btn pick" type="button" aria-pressed="false">이 내용 고르기</button>
+      </div>
+    </details>
+  </div>
+
+  <div class="basket">🧺 내가 고른 내용: <span id="picked" aria-live="polite">아직 고른 내용이 없어요.</span></div>
+
+  <div class="next"><a href="compare.html">← 1번 작품 비교하기</a><a href="essay.html">2번 비교 감상문으로 →</a></div>
+</main>
+<footer>수업용 자료입니다. 작품 이미지는 수업 외의 목적으로 사용하지 마세요.<br>작가 정보 참고: 한국민족문화대백과사전(조영석, 이수억), 매일신문 「옛그림 예찬」(현이도)</footer>
+<script src="app.js"></script>
+</body>
+</html>
